@@ -292,7 +292,6 @@ export const storeData: StoreData = {
   footer: {
     tagline: 'A loja de brinquedos mais charmosa de Uberlândia.',
     instagramLabel: 'Acompanhe no Instagram',
-    backToTopLabel: 'Voltar ao topo',
   },
 }
 

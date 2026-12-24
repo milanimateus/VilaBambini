@@ -135,7 +135,6 @@ export interface LocationContent {
 export interface FooterContent {
   tagline: string
   instagramLabel: string
-  backToTopLabel: string
 }
 
 export interface StoreData {
