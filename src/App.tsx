@@ -1,6 +1,8 @@
+import { CategoriesSection } from './sections/CategoriesSection'
 import { HeroSection } from './sections/HeroSection'
 import { HighlightsBar } from './sections/HighlightsBar'
 import { Navbar } from './sections/Navbar'
+import { StoreGallerySection } from './sections/StoreGallerySection'
 
 export function App() {
   return (
@@ -9,6 +11,8 @@ export function App() {
       <main>
         <HeroSection />
         <HighlightsBar />
+        <StoreGallerySection />
+        <CategoriesSection />
       </main>
     </div>
   )
