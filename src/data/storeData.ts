@@ -1,6 +1,12 @@
 import type { StoreData } from '../types/store'
 
 /**
+ * Resolve caminhos de arquivos em public/ respeitando o `base` configurado no Vite
+ * (funciona tanto localmente quanto em subcaminhos como /VilaBambini/ no GitHub Pages).
+ */
+const asset = (path: string) => `${import.meta.env.BASE_URL}${path.replace(/^\/+/, '')}`
+
+/**
  * Fonte única de verdade da Landing Page da Vila Bambini.
  *
  * Para atualizar textos, links, horários, fotos ou avaliações, basta editar este arquivo.
@@ -14,7 +20,7 @@ export const storeData: StoreData = {
     slogan: 'Onde a infância encontra a imaginação',
     tagline: 'A loja de brinquedos mais charmosa de Uberlândia',
     // TODO: substituir por versão PNG/SVG com fundo transparente quando disponível
-    logoSrc: '/images/logo.jpg',
+    logoSrc: asset('images/logo.jpg'),
     logoAlt: 'Logo da Vila Bambini Brinquedos',
     copyrightName: 'Vila Bambini | Brinquedos',
   },
@@ -56,7 +62,7 @@ export const storeData: StoreData = {
     secondaryCtaHref: '#localizacao',
     image: {
       // TODO: substituir pela foto real em destaque do interior da loja em /images/
-      src: '/images/placeholders/hero-loja.svg',
+      src: asset('images/placeholders/hero-loja.svg'),
       alt: 'Interior acolhedor da Vila Bambini com prateleiras de madeira, iluminação suave e brinquedos selecionados',
       caption: 'Nosso cantinho no Pátio Landscape',
     },
@@ -102,32 +108,32 @@ export const storeData: StoreData = {
     photos: [
       {
         id: 'galeria-fachada',
-        src: '/images/placeholders/galeria-1.svg',
+        src: asset('images/placeholders/galeria-1.svg'),
         alt: 'Entrada e balcão em verde sálvia da Vila Bambini no Pátio Landscape',
         caption: 'Nosso balcão acolhedor com o trenzinho de madeira da Vila',
         featured: true,
       },
       {
         id: 'galeria-prateleiras',
-        src: '/images/placeholders/galeria-2.svg',
+        src: asset('images/placeholders/galeria-2.svg'),
         alt: 'Prateleiras de madeira natural organizadas com brinquedos educativos',
         caption: 'Curadoria organizada por fases e estímulos',
       },
       {
         id: 'galeria-pelucias',
-        src: '/images/placeholders/galeria-3.svg',
+        src: asset('images/placeholders/galeria-3.svg'),
         alt: 'Cantinho de pelúcias macias e brinquedos afetivos em tons suaves',
         caption: 'Companheiros macios para todas as horas',
       },
       {
         id: 'galeria-presentes',
-        src: '/images/placeholders/galeria-4.svg',
+        src: asset('images/placeholders/galeria-4.svg'),
         alt: 'Mesa de embrulhos delicados para presentes da Vila Bambini',
         caption: 'Cada presente sai embalado com carinho',
       },
       {
         id: 'galeria-cantinho',
-        src: '/images/placeholders/galeria-5.svg',
+        src: asset('images/placeholders/galeria-5.svg'),
         alt: 'Espaço de descoberta e iluminação aconchegante no interior da loja',
         caption: 'Um ambiente pensado para explorar sem pressa',
       },
@@ -148,7 +154,7 @@ export const storeData: StoreData = {
         description:
           'Mordedores, chocalhos, texturas suaves e brinquedos sensoriais seguros para os primeiros meses e anos.',
         image: {
-          src: '/images/placeholders/cat-primeira-infancia.svg',
+          src: asset('images/placeholders/cat-primeira-infancia.svg'),
           alt: 'Brinquedos sensoriais e de primeira infância em cores suaves',
         },
       },
@@ -158,7 +164,7 @@ export const storeData: StoreData = {
         description:
           'Blocos de encaixe, quebra-cabeças e propostas inspiradas no brincar livre que estimulam coordenação e autonomia.',
         image: {
-          src: '/images/placeholders/cat-educativos-madeira.svg',
+          src: asset('images/placeholders/cat-educativos-madeira.svg'),
           alt: 'Brinquedos educativos de madeira natural e encaixe',
         },
       },
@@ -168,7 +174,7 @@ export const storeData: StoreData = {
         description:
           'Ursinhos, bonecos e naninhas cheios de ternura para virar o melhor amigo da hora de brincar e dormir.',
         image: {
-          src: '/images/placeholders/cat-pelucias-afetivos.svg',
+          src: asset('images/placeholders/cat-pelucias-afetivos.svg'),
           alt: 'Ursinhos de pelúcia e bonecos afetivos em tons naturais',
         },
       },
@@ -178,7 +184,7 @@ export const storeData: StoreData = {
         description:
           'Jogos de mesa, faz de conta, artes e desafios para reunir a família inteira longe das telas.',
         image: {
-          src: '/images/placeholders/cat-jogos-criatividade.svg',
+          src: asset('images/placeholders/cat-jogos-criatividade.svg'),
           alt: 'Jogos criativos e brinquedos de faz de conta para brincar em família',
         },
       },
@@ -201,7 +207,7 @@ export const storeData: StoreData = {
     signature: 'Com carinho, Família Vila Bambini',
     image: {
       // TODO: substituir pela foto real da família proprietária em /images/
-      src: '/images/placeholders/familia.svg',
+      src: asset('images/placeholders/familia.svg'),
       alt: 'Família proprietária da Vila Bambini sorrindo no interior da loja',
     },
   },
@@ -222,7 +228,7 @@ export const storeData: StoreData = {
         comment:
           'A loja é um encanto! Me ajudaram com tanta paciência a escolher um presente de madeira para o aniversário do meu filho, e a embalagem ficou lindíssima.',
         photo: {
-          src: '/images/placeholders/avaliacao-1.svg',
+          src: asset('images/placeholders/avaliacao-1.svg'),
           alt: 'Registro de cliente na Vila Bambini com sacola de presente',
         },
       },
@@ -234,7 +240,7 @@ export const storeData: StoreData = {
         comment:
           'Cheguei sem saber o que dar para minha sobrinha de 1 ano e saí encantado. Atendimento acolhedor de verdade e brinquedos diferentes de tudo que a gente vê por aí.',
         photo: {
-          src: '/images/placeholders/avaliacao-2.svg',
+          src: asset('images/placeholders/avaliacao-2.svg'),
           alt: 'Presente escolhido na Vila Bambini para primeira infância',
         },
       },
@@ -246,7 +252,7 @@ export const storeData: StoreData = {
         comment:
           'A Alice não queria ir embora! Um espaço calmo, cheiroso, super bem cuidado no Pátio Landscape. Dá para sentir o carinho da família em cada cantinho.',
         photo: {
-          src: '/images/placeholders/avaliacao-3.svg',
+          src: asset('images/placeholders/avaliacao-3.svg'),
           alt: 'Experiência encantadora de família visitando a Vila Bambini',
         },
       },
@@ -258,7 +264,7 @@ export const storeData: StoreData = {
         comment:
           'Compramos os primeiros brinquedos sensoriais do Bento aqui. Curadoria impecável, fácil de estacionar e atendimento super atencioso também pelo WhatsApp.',
         photo: {
-          src: '/images/placeholders/avaliacao-4.svg',
+          src: asset('images/placeholders/avaliacao-4.svg'),
           alt: 'Brinquedos sensoriais escolhidos por clientes na Vila Bambini',
         },
       },
