@@ -191,24 +191,52 @@ export function HighlightIcon({
   }
 }
 
-export function HeartLeafDivider({ className = 'h-5 w-36' }: { className?: string }) {
+export function HeartLeafDivider({
+  className = 'h-5 w-36',
+  tone = 'light',
+}: {
+  className?: string
+  tone?: 'light' | 'dark'
+}) {
+  const lineColor = tone === 'dark' ? '#EFE3CE' : '#7D8C5C'
+  const leafPrimary = tone === 'dark' ? '#EFE3CE' : '#7D8C5C'
+  const heartColor = tone === 'dark' ? '#C6945E' : '#2E4A29'
+
   return (
     <svg viewBox="0 0 160 22" fill="none" aria-hidden="true" className={className}>
-      <line x1="8" y1="11" x2="54" y2="11" stroke="#7D8C5C" strokeWidth="1.2" strokeLinecap="round" opacity="0.6" />
-      <line x1="106" y1="11" x2="152" y2="11" stroke="#7D8C5C" strokeWidth="1.2" strokeLinecap="round" opacity="0.6" />
+      <line
+        x1="8"
+        y1="11"
+        x2="54"
+        y2="11"
+        stroke={lineColor}
+        strokeWidth="1.2"
+        strokeLinecap="round"
+        opacity={tone === 'dark' ? '0.45' : '0.6'}
+      />
+      <line
+        x1="106"
+        y1="11"
+        x2="152"
+        y2="11"
+        stroke={lineColor}
+        strokeWidth="1.2"
+        strokeLinecap="round"
+        opacity={tone === 'dark' ? '0.45' : '0.6'}
+      />
       <circle cx="4" cy="11" r="2" fill="#C6945E" />
       <circle cx="156" cy="11" r="2" fill="#C6945E" />
       {/* Folhinhas esquerda */}
-      <path d="M66 11c-3-4-8-5-11-3 2 4 6 5 11 3z" fill="#7D8C5C" />
-      <path d="M62 12c-3 3-6 5-10 4 1-3 5-5 10-4z" fill="#C6945E" opacity="0.85" />
+      <path d="M66 11c-3-4-8-5-11-3 2 4 6 5 11 3z" fill={leafPrimary} opacity={tone === 'dark' ? '0.85' : '1'} />
+      <path d="M62 12c-3 3-6 5-10 4 1-3 5-5 10-4z" fill="#C6945E" opacity="0.9" />
       {/* Coração central */}
       <path
         d="M80 17.5s-6-4-6-7.7A3.3 3.3 0 0 1 80 7.7a3.3 3.3 0 0 1 6 2.1c0 3.7-6 7.7-6 7.7z"
-        fill="#2E4A29"
+        fill={heartColor}
       />
       {/* Folhinhas direita */}
-      <path d="M94 11c3-4 8-5 11-3-2 4-6 5-11 3z" fill="#7D8C5C" />
-      <path d="M98 12c3 3 6 5 10 4-1-3-5-5-10-4z" fill="#C6945E" opacity="0.85" />
+      <path d="M94 11c3-4 8-5 11-3-2 4-6 5-11 3z" fill={leafPrimary} opacity={tone === 'dark' ? '0.85' : '1'} />
+      <path d="M98 12c3 3 6 5 10 4-1-3-5-5-10-4z" fill="#C6945E" opacity="0.9" />
     </svg>
   )
 }
