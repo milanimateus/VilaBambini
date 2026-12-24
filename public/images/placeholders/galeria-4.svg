@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-label="Embalagem para Presente">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8F5EC"/>
+      <stop offset="100%" stop-color="#EAE3D2"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <path d="M 230 328 A 170 170 0 0 1 570 328" fill="none" stroke="#2E4A29" stroke-width="2" opacity="0.28"/>
+  <circle cx="280" cy="188" r="4" fill="#C6945E" opacity="0.55"/>
+  <circle cx="524" cy="196" r="5" fill="#7D8C5C" opacity="0.45"/>
+  <g transform="translate(352, 220)">
+      <rect x="14" y="36" width="68" height="54" rx="8" fill="#FAF9F5" stroke="#2E4A29" stroke-width="3"/>
+      <rect x="8" y="24" width="80" height="16" rx="5" fill="#7D8C5C" stroke="#2E4A29" stroke-width="3"/>
+      <rect x="42" y="24" width="12" height="66" fill="#C6945E"/>
+      <path d="M48 24 C34 4, 18 14, 34 24 M48 24 C62 4, 78 14, 62 24" fill="none" stroke="#C6945E" stroke-width="4" stroke-linecap="round"/>
+    </g>
+  <text x="400" y="374" text-anchor="middle" font-family="Nunito, system-ui, sans-serif" font-size="13" font-weight="700" letter-spacing="2.8" fill="#7D8C5C">GALERIA 04</text>
+  <text x="400" y="406" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-size="28" font-weight="600" fill="#2E4A29">Embalagem para Presente</text>
+  <text x="400" y="434" text-anchor="middle" font-family="Nunito, system-ui, sans-serif" font-size="15" fill="#4A3728" opacity="0.78">Feita com carinho na hora</text>
+</svg>
