@@ -5,6 +5,7 @@
   --color-forest: #2E4A29;
   --color-forest-dark: #233A1F;
   --color-sage: #7D8C5C;
+  --color-sage-dark: #55643B;
   --color-cream: #FAF9F5;
   --color-sand: #EFE3CE;
   --color-caramel: #C6945E;
@@ -39,8 +40,8 @@
     overflow-x: clip;
   }
 
-  section[id] {
-    scroll-margin-top: 5.5rem;
+  section[id]:not(#topo) {
+    scroll-margin-top: 5.25rem;
   }
 
   :focus-visible {

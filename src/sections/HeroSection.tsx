@@ -71,7 +71,7 @@ export function HeroSection() {
             </div>
 
             {hero.image.caption && (
-              <figcaption className="mt-3 flex items-center justify-center gap-2 text-center text-xs font-semibold text-sage sm:justify-end sm:text-sm">
+              <figcaption className="mt-3 flex items-center justify-center gap-2 text-center text-xs font-semibold text-sage-dark sm:justify-end sm:text-sm">
                 <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-caramel" />
                 <span>{hero.image.caption}</span>
               </figcaption>

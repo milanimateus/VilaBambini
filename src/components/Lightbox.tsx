@@ -69,7 +69,7 @@ export function Lightbox({
             type="button"
             onClick={onClose}
             aria-label="Fechar visualização ampliada"
-            className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-full bg-cream/15 text-cream transition-colors hover:bg-cream/25"
+            className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-full bg-cream/15 text-cream transition-colors hover:bg-cream/25 focus-visible:outline-cream"
           >
             <CloseIcon className="h-6 w-6" />
           </button>

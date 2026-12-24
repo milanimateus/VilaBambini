@@ -14,7 +14,7 @@ export function Footer() {
           <div className="flex flex-col items-center md:items-start">
             <a
               href="#topo"
-              className="group inline-flex flex-col items-center rounded-xl py-1 md:items-start"
+              className="group inline-flex flex-col items-center rounded-xl py-1 focus-visible:outline-cream md:items-start"
               aria-label={`${brand.fullName} — Voltar ao início`}
             >
               <span className="font-serif text-3xl leading-none font-semibold tracking-tight text-cream">
@@ -37,7 +37,7 @@ export function Footer() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label={`${footer.instagramLabel} ${contact.instagramHandle}`}
-              className="inline-flex min-h-[44px] items-center gap-2.5 rounded-full border border-cream/25 bg-cream/10 px-5 py-2.5 text-sm font-bold text-cream transition-colors hover:bg-cream/20"
+              className="inline-flex min-h-[44px] items-center gap-2.5 rounded-full border border-cream/25 bg-cream/10 px-5 py-2.5 text-sm font-bold text-cream transition-colors hover:bg-cream/20 focus-visible:outline-cream"
             >
               <InstagramIcon className="h-4 w-4 shrink-0 text-caramel" />
               <span>{contact.instagramHandle}</span>
@@ -45,7 +45,7 @@ export function Footer() {
 
             <a
               href="#topo"
-              className="inline-flex min-h-[44px] items-center gap-2 rounded-full border border-cream/20 px-4 py-2.5 text-sm font-semibold text-sand transition-colors hover:border-cream/45 hover:text-cream"
+              className="inline-flex min-h-[44px] items-center gap-2 rounded-full border border-cream/20 px-4 py-2.5 text-sm font-semibold text-sand transition-colors hover:border-cream/45 hover:text-cream focus-visible:outline-cream"
             >
               <ArrowUpIcon className="h-4 w-4 shrink-0" />
               <span>{footer.backToTopLabel}</span>

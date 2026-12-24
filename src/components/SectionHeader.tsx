@@ -17,7 +17,7 @@ export function SectionHeader({
 
   return (
     <header className={isCentered ? 'mx-auto max-w-2xl text-center' : 'max-w-2xl text-left'}>
-      <p className="text-xs font-bold tracking-[0.22em] text-sage uppercase">{eyebrow}</p>
+      <p className="text-xs font-bold tracking-[0.22em] text-sage-dark uppercase">{eyebrow}</p>
 
       <h2 className="mt-2.5 font-serif text-3xl leading-tight font-semibold text-forest sm:text-4xl">
         {title}

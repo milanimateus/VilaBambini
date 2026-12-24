@@ -111,7 +111,7 @@ export function StoreGallerySection() {
         </div>
 
         {/* Desktop: mosaico harmonioso com clique para ampliar (Lightbox) */}
-        <div className="mt-12 hidden md:grid md:grid-cols-4 md:grid-rows-2 md:gap-4 lg:gap-5">
+        <div className="mt-12 hidden md:grid md:auto-rows-[195px] md:grid-flow-dense md:grid-cols-4 md:gap-4 lg:auto-rows-[220px] lg:gap-5">
           {gallery.photos.map((photo, index) => {
             const isFeatured = Boolean(photo.featured) || index === 0
             return (
@@ -121,9 +121,7 @@ export function StoreGallerySection() {
                 onClick={() => setLightboxIndex(index)}
                 aria-label={`Ampliar foto: ${photo.caption}`}
                 className={`group relative overflow-hidden rounded-3xl border border-sage/15 bg-sand/50 text-left shadow-card transition-shadow hover:shadow-soft ${
-                  isFeatured
-                    ? 'md:col-span-2 md:row-span-2 min-h-[380px] lg:min-h-[440px]'
-                    : 'aspect-[4/3]'
+                  isFeatured ? 'md:col-span-2 md:row-span-2' : ''
                 }`}
               >
                 <img

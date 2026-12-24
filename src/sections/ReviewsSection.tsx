@@ -190,7 +190,7 @@ export function ReviewsSection() {
                     <p className="font-serif text-base font-semibold text-forest">
                       {review.author}
                     </p>
-                    <p className="text-xs font-medium text-sage">{review.context}</p>
+                    <p className="text-xs font-semibold text-sage-dark">{review.context}</p>
                   </footer>
                 </div>
               </article>
